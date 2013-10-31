@@ -14,6 +14,9 @@ view commit &bull; cpufreq: interactive: updates from android-3.10 branch
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/f0695993449d4398fdee7195fb0ba38259ca6f81">view commit &bull;</a> mdss:set brightness to min_bl if brightness is less than min_bl.  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/44397abb66cc852742341d5293c053e31a653691">view commit &bull;</a> mdss: reduce screen corruption during suspend/resume  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/7ba0f90b4d65bb518a1a027fef5c9e2a0ee240a9">view commit &bull;</a> Revert "acpuclock-8974: lower voltage for 300mhz by 25000 - match 8974pro"  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/81776c607446c09607d0e2ce3d24f64e661dd5f6">view commit &bull;</a> Merge in changes/fixes from N900P MJ4 source  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/955691f9f1ed37b9897f8cf99796ccb6bc987e06">view commit &bull;</a> msm: pm-8x60: Increase warn timeout for sleep sts check  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/62ec693aa240637ea7eea7a2615cabb26b39f3b9">view commit &bull;</a> msm: msm_bus: Correct the return value from register-client  
 
 **Beta Changelog**  
 0.3b: initial beta release  
