@@ -1,5 +1,7 @@
+[download for t-mobile](http://androtransfer.com/?developer=imoseyon&folder=hlte)  
+[download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)
 
-
+**leanKernel v1.0 (10/31/13)**  
 view commit &bull; cpufreq: interactive: updates from android-3.10 branch  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/1ab0e503b4f85260db2726384985739cfedaeafc">view commit &bull;</a> mdss: panel: fix purple "push" at low brightness using temperature  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/45199fc9a80382141e1a49d46346203ea3c9e44f">view commit &bull;</a> mdss: create a sysfs node for cpufreq_screen_on  
