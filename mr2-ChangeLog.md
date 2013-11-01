@@ -1,4 +1,4 @@
-[download for t-mobile](http://androtransfer.com/?developer=imoseyon&folder=hlte)  
+[download for n900t and n900w8](http://androtransfer.com/?developer=imoseyon&folder=hlte)  
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)
 
 **leanKernel v1.0 (10/31/13)**  
