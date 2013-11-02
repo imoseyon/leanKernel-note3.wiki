@@ -1,7 +1,7 @@
 [download for n900t and n900w8](http://androtransfer.com/?developer=imoseyon&folder=hlte)  
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)
 
-**leanKernel v1.0.2 (11/1/13)**
+**leanKernel v1.0.2 (11/1/13)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/301f612906a4094e29798e6fcb6c94a1e9dd4526">view commit &bull;</a> ramdisk: /data/data/leankernel/paneltemp to control panel temperature  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/49a395b2d0cb576314b10b3c3383ef110805871f">view commit &bull;</a> mdss: revert panel temp back to stock   
 view commit &bull; qdsp6v2: updates from codeaurora
