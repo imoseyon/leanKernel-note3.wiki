@@ -1,5 +1,5 @@
 [download for n900t and n900w8](http://androtransfer.com/?developer=imoseyon&folder=hlte)  
-[download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)
+[download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](https://www.wuala.com/imoseyon/note3)
 
 **leanKernel v1.1 (11/3/13)**  
