@@ -1,5 +1,12 @@
 [download for n900t and n900w8](http://androtransfer.com/?developer=imoseyon&folder=hlte)  
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)
+[mirror](https://www.wuala.com/imoseyon/note3)
+
+**leanKernel v1.1 (11/3/13)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/74f696c476e8ef244b4a711c96ef3e3d94404369">view commit &bull;</a> Revert "mdss:set brightness to min_bl if brightness is less than min_bl." - fix brightness problem  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/742d7b771e6edfce4e6a2096a97a57465b88a3de">view commit &bull;</a> ramdisk: lkconfig - just two options for now
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/cebca71d0fccbed6c777dbd5299437b1d28dee45">view commit &bull;</a> mdss: implement panel color control  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/45e645cf2a3423e4b1d07be5fd57d9258982e1ac">view commit &bull;</a> ramdisk: kill brightness at boot  
 
 **leanKernel v1.0.2 (11/1/13)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/301f612906a4094e29798e6fcb6c94a1e9dd4526">view commit &bull;</a> ramdisk: /data/data/leankernel/paneltemp to control panel temperature  
