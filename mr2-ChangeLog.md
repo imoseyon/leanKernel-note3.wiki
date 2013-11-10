@@ -2,6 +2,18 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](https://www.wuala.com/imoseyon/note3)
 
+**leanKernel v1.2 (11/10/13)**  
+view commit &bull; toolchain: upgraded to Linaro 13.10  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/e1ee3c18da7ea0ae53403dad4403a498d27591ba">view commit &bull;</a> ramdisk: lkconfig: add screen off maxfreq support  
+view commit &bull; camera/gpu/cpufreq/mdss updates/fixes from codeaurora  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/4f38189631657d71f90ef47b782375616ae6a8cd">view commit &bull;</a> ramdisk: lkconfig: add option to display current settings  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/59943985c9b7c8b5e0ab6048650d2498cefc55f4">view commit &bull;</a> 9005 MJ6 missed rtmutex related updates  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/6ebc734c333804e5a70396844e78413a8f963b20">view commit &bull;</a> N9005 MJ6 rest of changes (minus TIMA stuff)  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/248ae7a98d75132b80a345d11254b3ceb283ab36">view commit &bull;</a> N9005 MJ6 mdss changes  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/21adf295612ef27cd585316166f45f43e554bf2c">view commit &bull;</a> N9005 MJ6 es325 firmware  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/5bb1d5ea79077cae1d81d8a927b2d3d825cdd10d">view commit &bull;</a> N9005 MJ6 camera changes  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/e3cae906326b2ab5a81ef6f445919b9bec71a9b6">view commit &bull;</a> Linux 3.4.68  
+
 **leanKernel v1.1 (11/3/13)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/74f696c476e8ef244b4a711c96ef3e3d94404369">view commit &bull;</a> Revert "mdss:set brightness to min_bl if brightness is less than min_bl." - fix brightness problem  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/742d7b771e6edfce4e6a2096a97a57465b88a3de">view commit &bull;</a> ramdisk: lkconfig - just two options for now  
