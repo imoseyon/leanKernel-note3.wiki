@@ -1,4 +1,4 @@
-[download for n900t and n900w8](http://androtransfer.com/?developer=imoseyon&folder=hlte)  
+[download for n900t/n900w8/n900v](http://androtransfer.com/?developer=imoseyon&folder=hlte)  
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](https://www.wuala.com/imoseyon/note3)
 
