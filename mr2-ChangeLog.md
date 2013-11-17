@@ -4,7 +4,7 @@
 
 **leanKernel v1.3 (11/16/13)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/a32433916f1c2a9ccaeb89930d5a5ee480b238c9">view commit &bull;</a> defconfig: turn off more debug stuff for leaner kernel  
-<a href="http://github.com/imoseyon/leanKernel-note3/commit/14cc5e911c085f5a3c2397f7009a76236bd46d2c">view commit &bull;</a> ramdisk: lkconfig option for btweak  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/14cc5e911c085f5a3c2397f7009a76236bd46d2c">view commit &bull;</a> ramdisk: lkconfig option for **btweak** (slightly raise min brightness)  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/4b75a9618299c5956ec2baec3f5a2763006763e6">view commit &bull;</a> mdss: sysfs node for minimum brightness tweak - keep min at min_bl  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/90495cf0d2407c14729e397a81c6df33f03953d0">view commit &bull;</a> Revert "Revert "msm: mdss: maintain backlight-related variables in mfd structure""  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/0ca9982f138a7f9e6a749b5d20162dd0bb117627">view commit &bull;</a> Revert "N9005 MJ6 mdss changes"  
