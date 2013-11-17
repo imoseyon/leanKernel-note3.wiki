@@ -10,6 +10,9 @@
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/0ca9982f138a7f9e6a749b5d20162dd0bb117627">view commit &bull;</a> Revert "N9005 MJ6 mdss changes"  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/e8fa1f95b210d91f2462d8679279477fde51df98">view commit &bull;</a> Linux 3.4.69  
 
+**leanKernel v1.2.1 (11/11/13)** 
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/0592a5a5a7afacf705566eb6389aa538c78474f3">view commit &bull;</a> camera: fix camera for custom TMO ROMs which don't play well with mj6  
+
 **leanKernel v1.2 (11/10/13)**  
 view commit &bull; toolchain: upgraded to Linaro 13.10  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/e1ee3c18da7ea0ae53403dad4403a498d27591ba">view commit &bull;</a> ramdisk: lkconfig: add screen off maxfreq support  
