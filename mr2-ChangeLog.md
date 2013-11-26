@@ -2,6 +2,16 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](https://www.wuala.com/imoseyon/note3)
 
+**leanKernel v1.4 (11/25/13)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/a668a49686f4801a105e5c7721426ed5178eb777">view commit &bull;</a> defconfig: disable CACHE_ERP  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/ddce93868fd51153f0eab609b0afd552c5148e3b">view commit &bull;</a> EXPERIMENTAL: acpuclock: tweak L2 bus bw and overclock 2.8ghz slot  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/2a78b0b230cdabe0d1df450683f0019d755a936d">view commit &bull;</a> Linux 3.4.70  
+view commit &bull; qseecom: fixes and updates from codeaurora  
+view commit &bull; kgsl/mdss/ocmem/etc: fixes and updates from codeaurora   
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/850b76b800783e00352a97cd25d860794dc0c077">view commit &bull;</a> touchscreen: use system_wq instead of dedicated workqueues  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/4be5b3a456973f90261f96db984f43b27dc84303">view commit &bull;</a> cpufreq: ondemand: use system_wq instead of dedicated workqueues  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/58e513ac6b90c6e604e500b85cb8033a9981235e">view commit &bull;</a> cpufreq: ondemand: update sampling rate only on right CPUs  
+
 **leanKernel v1.3 (11/16/13)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/a32433916f1c2a9ccaeb89930d5a5ee480b238c9">view commit &bull;</a> defconfig: turn off more debug stuff for leaner kernel  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/14cc5e911c085f5a3c2397f7009a76236bd46d2c">view commit &bull;</a> ramdisk: lkconfig option for **btweak** (slightly raise min brightness)  
