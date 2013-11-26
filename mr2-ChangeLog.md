@@ -1,6 +1,6 @@
 [download for n900t / n900w8 / n900v](http://androtransfer.com/?developer=imoseyon&folder=hlte)  
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
-[mirror](https://www.wuala.com/imoseyon/note3)
+[mirror](http://goo.im/devs/imoseyon/hlte)
 
 **leanKernel v1.4 (11/25/13)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/a668a49686f4801a105e5c7721426ed5178eb777">view commit &bull;</a> defconfig: disable CACHE_ERP  
