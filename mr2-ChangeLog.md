@@ -5,6 +5,9 @@
 **leanKernel v1.4 (11/25/13)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/a668a49686f4801a105e5c7721426ed5178eb777">view commit &bull;</a> defconfig: disable CACHE_ERP  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/ddce93868fd51153f0eab609b0afd552c5148e3b">view commit &bull;</a> EXPERIMENTAL: acpuclock: tweak L2 bus bw and overclock 2.8ghz slot  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/934514472caf110f3f64690dc68a571b51f579a0">view commit &bull;</a> MJ7 keyboard update from N9005  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/158aec87f9cc50de1285566ed5af385b4699d657">view commit &bull;</a> defconfig: disable tima_* and timer_stats  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/5c29fc1b0bfe7e1dd33f123f0597809d904d942f">view commit &bull;</a> qseecom: don't care if service has to be interrupted to suspend  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/2a78b0b230cdabe0d1df450683f0019d755a936d">view commit &bull;</a> Linux 3.4.70  
 view commit &bull; qseecom: fixes and updates from codeaurora  
 view commit &bull; kgsl/mdss/ocmem/etc: fixes and updates from codeaurora   
