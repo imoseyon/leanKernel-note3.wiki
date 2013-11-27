@@ -2,7 +2,7 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](http://goo.im/devs/imoseyon/hlte)
 
-**leanKernel v1.4 (11/26/13)**  
+**leanKernel v1.4.2 (11/26/13)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/cafad9e7c88459a389cc68ad15c76395d4683c35">view commit &bull;</a> acpuclock: remove L2 tweak but keep 2.8ghz slot   
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/c4268e0b5f29a2e91643a1c9a114a5999692dd9c">view commit &bull;</a> Revert "defconfig: disable CACHE_ERP" but disable MSM_L1_ERR_PANIC just for TMO  
 
