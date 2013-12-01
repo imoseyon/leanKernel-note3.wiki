@@ -2,6 +2,18 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](http://goo.im/devs/imoseyon/hlte)
 
+**leanKernel v1.5 (11/30/13)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/64c93c35df820442c84ef77bc6140d9a15e56995">view commit &bull;</a> Linux 3.4.71  
+view commit &bull; iommu: msm: bunch of updates/fixes from codeaurora  
+view commit &bull; msm: tty: bunch of updates/fixes from codeaurora  
+view commit &bull; msm: usb/vidc/sync/spmi/gpio: bunch of updates/fixes from codeaurora  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/476cf5d8b1fd7774462f57953f95df40fda2c04e">view commit &bull;</a> msm: remove fmem support  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/7516964ed0e091d393165cee14800ea00524ff3b">view commit &bull;</a> drivers/staging: reduce buffer size to save kernel memory size   
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/6eb3e6e83f30aa4f3aa71e0d9f60fe3574655b36">view commit &bull;</a> cpufreq: ondemand: Boost CPU frequency only for touch input  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/f64a028233e66e80414939dbd978eb837b04cf9b">view commit &bull;</a> cpufreq: ondemand: Fix hotplug deadlock with store_powersave_bias  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/c29eee07853b09dd8b0c8c4f6305084d1b080fe8">view commit &bull;</a> cpufreq: ondemand: Fix update_sampling_rate race with hotplug  
+view commit &bull; Toolchain updated to Linaro 13.11  
+
 **leanKernel v1.4.2 (11/26/13)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/cafad9e7c88459a389cc68ad15c76395d4683c35">view commit &bull;</a> acpuclock: remove L2 tweak but keep 2.8ghz slot   
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/c4268e0b5f29a2e91643a1c9a114a5999692dd9c">view commit &bull;</a> Revert "defconfig: disable CACHE_ERP" but disable MSM_L1_ERR_PANIC just for TMO  
