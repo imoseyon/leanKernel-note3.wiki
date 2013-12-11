@@ -2,6 +2,18 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](http://goo.im/devs/imoseyon/hlte)
 
+**leanKernel v1.6 (12/10/13)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/9290491d810baabefea3e61c02e6ba4de932a01e">view commit &bull;</a> Linux 3.4.73  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/ea5ca023c220837253a434a6a9419eb74193a0a5">view commit &bull;</a> arm/dt: gpu: EXPERIMENTAL: increase idle timeout for performance  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/87047af953a88e08d8ed43b2627c100d8a70bc81">view commit &bull;</a> Linux 3.4.72  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/b150a68d38fab05a94ac275e7de1a9157bd744f6">view commit &bull;</a> msm: mdss: Fix NULL pointer dereference in mdss_mdp_display_wait4comp  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/7ff80858352665997dd30c923834656d72995b87">view commit &bull;</a> sched: Fix clear NOHZ_BALANCE_KICK  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/6ba75d5e419dfbd45308f320b74346b641ba9fce">view commit &bull;</a> writeback: fix race that cause writeback hung  
+view commit &bull; fs-writeback: bunch of updates/fixes from Linux v3.12  
+view commit &bull; msm: vidc: bunch of updates/fixes from codeaurora  
+view commit &bull; msm: thermal: bunch of updates/fixes from codeaurora  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/a3ec5bc34f81061c2b68a0ef94b5cb7ea4a0c836">view commit &bull;</a> msm: acpuclock: Fix acpuclk_data null pointer dereference  
+
 **leanKernel v1.5 (11/30/13)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/64c93c35df820442c84ef77bc6140d9a15e56995">view commit &bull;</a> Linux 3.4.71  
 view commit &bull; iommu: msm: bunch of updates/fixes from codeaurora  
