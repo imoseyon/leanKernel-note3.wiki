@@ -2,6 +2,16 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](http://goo.im/devs/imoseyon/hlte)
 
+**leanKernel v1.7 (12/16/13)**  
+view commit &bull; ARM: implement LoUIS cache maintenance ops  
+view commit &bull; cpufreq: interactive: updates from codeaurora    
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/cb9dd3fb90746b21213c60b2b6209776f8286918">view commit &bull;</a> cpufreq: ondemand: set screen off max freq to 2.2ghz  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/6e7f95617baaeec532866ccdb9526ed09e96061e">view commit &bull;</a> block: Reserve only one queue tag for sync IO if only 3 tags are available  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/35abd5b42af10e1b6d60fb0f7b9b0fb54ce25d5b">view commit &bull;</a> mm, vmalloc: use well-defined find_last_bit() func  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/5a9ab6d2b4fabca1131672f60f66d6ee891efa2e">view commit &bull;</a> readahead: make context readahead more conservative  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/dc95042e5209e8228e048e89afeba79df3984f15">view commit &bull;</a> Linux 3.4.74  
+view commit &bull; mdnie lite control interface by whathub and yank555  
+
 **leanKernel v1.6 (12/10/13)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/9290491d810baabefea3e61c02e6ba4de932a01e">view commit &bull;</a> Linux 3.4.73  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/ea5ca023c220837253a434a6a9419eb74193a0a5">view commit &bull;</a> arm/dt: gpu: EXPERIMENTAL: increase idle timeout for performance  
