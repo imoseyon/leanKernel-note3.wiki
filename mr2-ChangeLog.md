@@ -2,6 +2,19 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](http://goo.im/devs/imoseyon/hlte)
 
+**leanKernel v1.8 (12/25/13)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/4362d9a123102f9ed8724222c67016c2742e6117">view commit &bull;</a> ramdisk: lkconfig: control gpu governor  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/7f6e3b04b9e47ef68379fb60d70a0fd676aa7b70">view commit &bull;</a> defconfig: enable powersave governor for gpu  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/a9903ec88c7b507b176485d3e1bab68091dcb705">view commit &bull;</a> devfreq: squashed updates from codeaurora  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/ad2bb57fd1ad6ac8eefdd8646e25fd36ee0a5289">view commit &bull;</a> msm: kgsl: make msm-adreno-tz the default governor for adreno  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/8b0fa0eba0ced5131d85fef344530c49fd794bb3">view commit &bull;</a> msm: kgsl: convert pwrscale framework to use devfreq - enable GPU governors  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/beb58d7e76ae186f537ed72ed4f7e98bde8c2fc9">view commit &bull;</a> cpufreq: interactive: set some defaults for the sync freq feature  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/2979997289edb37815958cb36fb0a23440596aa4">view commit &bull;</a> Makefile: specify arch as armv7  
+view commit &bull; ARM: cacheflush updates from Linux v3.12  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/bf3e46d708a7c79c1af656cf99f7493d52ae3016">view commit &bull;</a> Linux 3.4.75  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/beb58d7e76ae186f537ed72ed4f7e98bde8c2fc9">view commit &bull;</a> cpufreq: interactive: set some defaults for the sync freq feature  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/1a4fadfa309ced021b0571c34f767fbcd89cab97">view commit &bull;</a> cpufreq: interactive: Modifying sync_freq implementation  
+
 **leanKernel v1.7 (12/16/13)**  
 view commit &bull; ARM: implement LoUIS cache maintenance ops  
 view commit &bull; cpufreq: interactive: updates from codeaurora    
