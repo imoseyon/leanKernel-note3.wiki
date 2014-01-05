@@ -2,6 +2,14 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](http://goo.im/devs/imoseyon/hlte)
 
+**leanKernel v1.9 (1/4/13)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/05d5430b8e44daa04a4f68d22f3a9030bdffba5c">view commit &bull;</a> Changed toolchain to gcc 4.8 (Linaro 13.12)  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/12fea746faa80c49f0a58c64e2a182735d3af0b4">view commit &bull;</a> acpuclock: lower voltage floor to 600mV  
+view commit &bull; net: wireless: upgrade to latest bcmdhd driver from android repo  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/75b1ba77a693a7fde9afbd8f56667aabdfd494b8">view commit &bull;</a> net: wireless: switch to standard directory  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/82665fce73f0894ec9200170b61ea6027cfcf6a3">view commit &bull;</a> cpufreq: ondemand: fix timer-related list corruption in store_powersave_bias()  
+view commit &bull; various codeaurora updates/changes for mdss, mmc, clock, workqueue, etc.  
+
 **leanKernel v1.8 (12/25/13)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/4362d9a123102f9ed8724222c67016c2742e6117">view commit &bull;</a> ramdisk: lkconfig: control gpu governor  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/7f6e3b04b9e47ef68379fb60d70a0fd676aa7b70">view commit &bull;</a> defconfig: enable powersave governor for gpu  
