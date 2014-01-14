@@ -2,6 +2,13 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](http://goo.im/devs/imoseyon/hlte)
 
+**leanKernel v1.9.3 (1/13/13)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/b64af5b3003e3b3a0c1a8d5830956b9a378d0b5b">view commit &bull;</a> ramdisk: remove container setup  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/e935f9c83b9119398a47fc63a7c44a7b35d32c4c">view commit &bull;</a> msm: kgsl: Fix mem leak when page allocation fails  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/3ae0c43a0fd72fb02c370bf6e0b26dad096a0074">view commit &bull;</a> diag: dci: Safeguard to prevent Integer Underflow and Memory Leak  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/9737fd82070d513028d4ea8c95b09fd321a14698">view commit &bull;</a> cpufreq: Fix policy getting stuck when user & kernel min/max don't overlap  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/4eb88653369cf68be36aa12bc05549077b98f210">view commit &bull;</a> Linux 3.4.76  
+
 **leanKernel v1.9 (1/4/13)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/05d5430b8e44daa04a4f68d22f3a9030bdffba5c">view commit &bull;</a> Changed toolchain to gcc 4.8 (Linaro 13.12)  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/12fea746faa80c49f0a58c64e2a182735d3af0b4">view commit &bull;</a> acpuclock: lower voltage floor to 600mV  
