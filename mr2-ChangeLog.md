@@ -3,7 +3,7 @@
 [mirror](http://goo.im/devs/imoseyon/hlte)
 
 **leanKernel v1.10 (1/20/13)**  
-<a href="http://github.com/imoseyon/leanKernel-note3/commit/1a65f213b595d266231ede36c2457e30beb9143a">view commit &bull;</a> ramdisk: lkconfig: add an option to restart mpdecision
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/1a65f213b595d266231ede36c2457e30beb9143a">view commit &bull;</a> ramdisk: lkconfig: add an option to restart mpdecision  
 view commit &bull; bam_dmux: bunch of updates/fixes from codeaurora  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/1476f868dc7a5c0502598a322d90e053938f2a8f">view commit &bull;</a> SELinux: Fix possible NULL pointer dereference in selinux_inode_permission()  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/aeb77890aec9bc7af35f56986bfc49fba9ec3cd3">view commit &bull;</a> mdss: use a nonthreaded interrupt  
