@@ -2,6 +2,13 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](http://goo.im/devs/imoseyon/hlte)
 
+**leanKernel v1.10 (1/20/13)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/1a65f213b595d266231ede36c2457e30beb9143a">view commit &bull;</a> ramdisk: lkconfig: add an option to restart mpdecision
+view commit &bull; bam_dmux: bunch of updates/fixes from codeaurora  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/1476f868dc7a5c0502598a322d90e053938f2a8f">view commit &bull;</a> SELinux: Fix possible NULL pointer dereference in selinux_inode_permission()  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/aeb77890aec9bc7af35f56986bfc49fba9ec3cd3">view commit &bull;</a> mdss: use a nonthreaded interrupt  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/dfeed69d811eadb974925130455d021ee0a46d9d">view commit &bull;</a> Linux 3.4.77  
+
 **leanKernel v1.9.3 (1/13/13)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/b64af5b3003e3b3a0c1a8d5830956b9a378d0b5b">view commit &bull;</a> ramdisk: remove container setup  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/e935f9c83b9119398a47fc63a7c44a7b35d32c4c">view commit &bull;</a> msm: kgsl: Fix mem leak when page allocation fails  
