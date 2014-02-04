@@ -2,6 +2,14 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](http://goo.im/devs/imoseyon/hlte)
 
+**leanKernel v1.11 (2/3/13)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/9acf6cde1151ae07e9ab01e19898f7cca4fc4a8d">view commit &bull;</a> camera_v2: JPEG 1.0: add alignment check on register offset  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/f2b32d6c4e362913a455567ff34249738f7996ce">view commit &bull;</a> ping: prevent NULL pointer dereference on write to msg_name  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/7874e047905a4f1fd36a4b215adb248fad18e9b7">view commit &bull;</a> Linux 3.4.78  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/2aa7382ef3ea2c402c680168dc0f3a4b1d050d98">view commit &bull;</a> msm: camera: Fix possible NULL pointer dereference.  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/3f0eaf8bac8149e6780a8762e2e96da222c7f691">view commit &bull;</a> ARM: dts: msm: Modify bus vector for RNG client on msm8974  
+view commit &bull; Toolchain updated to Linaro 14.01  
+
 **leanKernel v1.10 (1/20/13)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/1a65f213b595d266231ede36c2457e30beb9143a">view commit &bull;</a> ramdisk: lkconfig: add an option to restart mpdecision  
 view commit &bull; bam_dmux: bunch of updates/fixes from codeaurora  
