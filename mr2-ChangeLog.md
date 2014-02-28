@@ -2,6 +2,14 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](http://goo.im/devs/imoseyon/hlte)
 
+**leanKernel v1.12 (2/28/13)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/1db367588f758fbe1fb1bc6a99762d82fcc55e6d">view commit &bull;</a> mdss: HACK: restart mpdecision at regular screen on/off interval  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/d2e2330c2d5d267cc2f0e21c12b9b1bc17c3a1a4">view commit &bull;</a> hlte: power enhancement for wacom hardware.  
+view commit &bull; msm: some updates/fixes from codeaurora  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/8adb774dc48a52f5244378a06992c66cc3021ce5">view commit &bull;</a> Linux 3.4.80  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/55a32188de283d541483797786b0f76b262b8b0a">view commit &bull;</a> Linux 3.4.79  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/e5f72c9ec39d3c2d17bdea1a9fb1b9d1fd1ece41">view commit &bull;</a> touchscreen: add suspend hooks to synaptics_i2c_rmi  
+
 **leanKernel v1.11 (2/3/13)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/9acf6cde1151ae07e9ab01e19898f7cca4fc4a8d">view commit &bull;</a> camera_v2: JPEG 1.0: add alignment check on register offset  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/f2b32d6c4e362913a455567ff34249738f7996ce">view commit &bull;</a> ping: prevent NULL pointer dereference on write to msg_name  
