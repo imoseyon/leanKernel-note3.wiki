@@ -9,6 +9,7 @@ view commit &bull; msm: some updates/fixes from codeaurora
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/8adb774dc48a52f5244378a06992c66cc3021ce5">view commit &bull;</a> Linux 3.4.80  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/55a32188de283d541483797786b0f76b262b8b0a">view commit &bull;</a> Linux 3.4.79  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/e5f72c9ec39d3c2d17bdea1a9fb1b9d1fd1ece41">view commit &bull;</a> touchscreen: add suspend hooks to synaptics_i2c_rmi  
+view commit &bull; Toolchain updated to Linaro 14.02  
 
 **leanKernel v1.11 (2/3/13)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/9acf6cde1151ae07e9ab01e19898f7cca4fc4a8d">view commit &bull;</a> camera_v2: JPEG 1.0: add alignment check on register offset  
