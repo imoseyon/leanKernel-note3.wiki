@@ -10,7 +10,7 @@ view commit &bull; cherry-pick some mdss commits from CA via CM
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/4941029db45337e3503058df329951668afb60dc">view commit &bull;</a> cpufreq: ondemand: remove CA stuff - revert to mainline  
 
 **leanKernel v2.0**  
-<a href="http://github.com/imoseyon/leanKernel-note3/commit/6a8b088c10e1a2be03e99e2cadd295c264ac87c7">view commit &bull;</a> cpufreq: interactive: while overclocking, favor stock max unless load => 99
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/6a8b088c10e1a2be03e99e2cadd295c264ac87c7">view commit &bull;</a> cpufreq: interactive: while overclocking, favor stock max unless load => 99  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/4a7529673305688813d1e4e78f2bc0676dd7a04a">view commit &bull;</a> Linux 3.4.82  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/d2fe71076c497a906ede31ba89d70054d04d26e1">view commit &bull;</a> Linux 3.4.81  
 view commit &bull; port commits from leanKernel for Android 4.3  
