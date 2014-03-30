@@ -9,7 +9,7 @@ view commit &bull;</a> Upgrade to Linaro toolchain 14.03
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/c580c514c8d0d408214a0646d424577b23a27c1b">view commit &bull;</a> kgsl: fix crash due to get_dev_status when selecting ondemand    
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/c1e75ac2b738d0ad74d108bca26ae8f549d23250">view commit &bull;</a> Some changes from N900PVPUCNAB adapted for N900T source  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/5123f5454c94b3382113e88436375bf18701e784">view commit &bull;</a> cpufreq: interactive: set some defaults for the sync freq feature  
-commit &bull;</a> Some writeback/sync commits backported from mainline Linux v3.13  
+view commit &bull;</a> Some writeback/sync commits backported from mainline Linux v3.13  
  
 **leanKernel v2.1 (3/16/14)**  
 view commit &bull; cherry-pick some mdss commits from CA via CM  
