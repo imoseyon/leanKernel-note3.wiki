@@ -5,7 +5,7 @@
 **leanKernel v2.2 (3/29/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/21982b6d7862d7576335b66250f8fb1263cf01a1">view commit &bull;</a> ramdisk: lkconfig: re-enable support X governor  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/6553d197589e97dc4b297de96eace055b079fe1c">view commit &bull;</a> Linux 3.4.84  
-commit &bull;</a> Upgrade to Linaro toolchain 14.03  
+view commit &bull;</a> Upgrade to Linaro toolchain 14.03  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/c580c514c8d0d408214a0646d424577b23a27c1b">view commit &bull;</a> kgsl: fix crash due to get_dev_status when selecting ondemand    
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/c1e75ac2b738d0ad74d108bca26ae8f549d23250">view commit &bull;</a> Some changes from N900PVPUCNAB adapted for N900T source  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/5123f5454c94b3382113e88436375bf18701e784">view commit &bull;</a> cpufreq: interactive: set some defaults for the sync freq feature  
