@@ -2,6 +2,18 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
+**leanKernel v2.3 (4/4/14)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/1a17737c59a83ae2dfd33e302ad34c15b95236a5">view commit &bull;</a> Linux 3.4.86  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/eff86ff4cc03e311d6b81df351f78f50228827e8">view commit &bull;</a> ramdisk: merge relevant content from N900PVPUCNC5  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/415d9381cec6f8e9d3d7151efc409d740e532574">view commit &bull;</a> sound: soc: update from N900PVPUCNC5  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/b6d39e55556b907f651f89e6c91396f159bbf23b">view commit &bull;</a> msm: mdss: update from N900PVPUCNC5  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/87e8d7518a5efe10ab2a80e123fbaecee46d3a11">view commit &bull;</a> binder: update from N900PVPUCNC5  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/36facee2fd599d775a1c8a172e2bbd346c7642c7">view commit &bull;</a> usb: gadget disconnect changes from N9005XXUENB7  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/03afeb7a243bf8bd6a565873c2ab330a95cd92ab">view commit &bull;</a> ramdisk: lkconfig: add an option to restart mpdecision  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/8b09d8048426a877b721332acdf1407b6000e721">view commit &bull;</a> Linux 3.4.85  
+view commit &bull; Faux's Sound Control  
+view commit &bull; cherry picked some commits from cm-11.0  
+view commit &bull; ocmem: some tweaks  
 **leanKernel v2.2 (3/29/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/21982b6d7862d7576335b66250f8fb1263cf01a1">view commit &bull;</a> ramdisk: lkconfig: re-enable support X governor  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/6553d197589e97dc4b297de96eace055b079fe1c">view commit &bull;</a> Linux 3.4.84  
