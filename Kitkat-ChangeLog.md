@@ -14,6 +14,7 @@
 view commit &bull; Faux's Sound Control  
 view commit &bull; cherry picked some commits from cm-11.0  
 view commit &bull; ocmem: some tweaks  
+
 **leanKernel v2.2 (3/29/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/21982b6d7862d7576335b66250f8fb1263cf01a1">view commit &bull;</a> ramdisk: lkconfig: re-enable support X governor  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/6553d197589e97dc4b297de96eace055b079fe1c">view commit &bull;</a> Linux 3.4.84  
