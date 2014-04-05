@@ -12,7 +12,7 @@
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/03afeb7a243bf8bd6a565873c2ab330a95cd92ab">view commit &bull;</a> ramdisk: lkconfig: add an option to restart mpdecision  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/8b09d8048426a877b721332acdf1407b6000e721">view commit &bull;</a> Linux 3.4.85  
 view commit &bull; Faux's Sound Control  
-view commit &bull; cherry picked some commits from cm-11.0  
+view commit &bull; cherry picked some commits from cm-11.0/CA  
 view commit &bull; ocmem: some tweaks  
 
 **leanKernel v2.2 (3/29/14)**  
