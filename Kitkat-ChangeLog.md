@@ -2,6 +2,13 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
+**leanKernel v2.4 (4/21/14)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/a63b57fe9c60b96dae01b45e87f5ca0f5b102cd7">view commit &bull;</a> HACK: allow USB charging at 1A  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/e13f36a3636bbb0f33cb03515ef95dc120ab8115">view commit &bull;</a> Linux 3.4.87  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/6609bb86afe79ed638287dbde18399cc9d90ffb7">view commit &bull;</a> cpufreq: interactive: turn boost_pulse off on boost off  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/95b76ca6f545b6457f64b78b82373a4a63949ca2">view commit &bull;</a> cpufreq: interactive: restructure CPUFREQ_GOV_LIMITS  
+view commit &bull; fixes from CodeAurora  
+
 **leanKernel v2.3 (4/4/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/1a17737c59a83ae2dfd33e302ad34c15b95236a5">view commit &bull;</a> Linux 3.4.86  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/eff86ff4cc03e311d6b81df351f78f50228827e8">view commit &bull;</a> ramdisk: merge relevant content from N900PVPUCNC5  
