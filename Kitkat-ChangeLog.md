@@ -2,6 +2,12 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
+**leanKernel v2.5 (5/10/14)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/584a397cfc9f5766185ea70a2d30a4624ab34666">view commit &bull;</a> defconfig: enable NTFS support  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/f79aa6bf1d957c2c7e8219005f8f343f97cf0bf9">view commit &bull;</a> Linux 3.4.89  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/ee3b26243c40f7ce8dc357006bb3e15856216d53">view commit &bull;</a> Linux 3.4.88  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/35876af54d5f329cec5c68fe17a342c261838b18">view commit &bull;</a> ramdisk: bootpath update from ND3  
+
 **leanKernel v2.4 (4/21/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/a63b57fe9c60b96dae01b45e87f5ca0f5b102cd7">view commit &bull;</a> HACK: allow USB charging at 1A  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/e13f36a3636bbb0f33cb03515ef95dc120ab8115">view commit &bull;</a> Linux 3.4.87  
