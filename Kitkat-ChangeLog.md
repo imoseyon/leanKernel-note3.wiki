@@ -2,6 +2,10 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
+**leanKernel v2.6 (5/28/14)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/e50b264de8e5f433b44835d6abe4230543d37288">view commit &bull;</a> Linux 3.4.91  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/410602a126031d6469cd002bf3d790b31f65a1f4">view commit &bull;</a> Linux 3.4.90  
+
 **leanKernel v2.5 (5/10/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/584a397cfc9f5766185ea70a2d30a4624ab34666">view commit &bull;</a> defconfig: enable NTFS support  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/f79aa6bf1d957c2c7e8219005f8f343f97cf0bf9">view commit &bull;</a> Linux 3.4.89  
