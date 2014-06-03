@@ -2,6 +2,11 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
+**leanKernel v3.0 (6/2/14) NE6 ONLY**  
+view commit &bull; Toolchain upgrade to gcc 4.9 (Linaro 14.05)    
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/03d34c4cf1cc9e878d5bc9931c6df19f7ca07483">view commit &bull;</a> ramdisk: merged stock N900TUVUDNE6 ramdisk  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/0effe7de16a54bacae0627232b63c9ef2e81bc26">view commit &bull;</a> Merge in N900TUVUDNE6 kernel code changes  
+
 **leanKernel v2.6 (5/28/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/e50b264de8e5f433b44835d6abe4230543d37288">view commit &bull;</a> Linux 3.4.91  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/410602a126031d6469cd002bf3d790b31f65a1f4">view commit &bull;</a> Linux 3.4.90  
