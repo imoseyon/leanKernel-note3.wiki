@@ -2,7 +2,7 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
-**leanKernel v3.1 (6/22/14)**
+**leanKernel v3.1 (6/22/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/0a32344bb4ddf5ab9a9b88459e5e2fe875862530">view commit &bull;</a> Linux 3.4.94  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/9df416c3de36c0775ee32606b80c5ac9c7eaaf67">view commit &bull;</a> Linux 3.4.93  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/b7919f5d55d247335c07b3e0034ee5a81f29612e">view commit &bull;</a> Linux 3.4.92  
