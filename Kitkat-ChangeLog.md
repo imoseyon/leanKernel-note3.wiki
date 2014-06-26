@@ -2,6 +2,10 @@
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
+**leanKernel v3.2 (6/25/14)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/f66dc618d9144c04e695c11e5df016f638ca8059">view commit &bull;</a> merge NF1 stock ramdisk  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/9b9f167e6fce683ee321e3cfd5089ea650306eef">view commit &bull;</a> N900TUVUDNF1 update  
+
 **leanKernel v3.1 (6/22/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/0a32344bb4ddf5ab9a9b88459e5e2fe875862530">view commit &bull;</a> Linux 3.4.94  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/9df416c3de36c0775ee32606b80c5ac9c7eaaf67">view commit &bull;</a> Linux 3.4.93  
