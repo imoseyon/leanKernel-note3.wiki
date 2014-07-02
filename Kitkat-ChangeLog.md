@@ -1,5 +1,6 @@
 [download for n900t / n900w8 / n900v](http://1drv.ms/1pJPexn)  
 [download for others](http://1drv.ms/1pXzyT1)  
+[download for aosp](http://1drv.ms/1pK3eqW)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
 **leanKernel v3.2 (6/25/14)**  
