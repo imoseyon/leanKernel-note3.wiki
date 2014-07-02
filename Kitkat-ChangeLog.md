@@ -1,4 +1,4 @@
-[download for n900t / n900w8 / n900v](http://androtransfer.com/?developer=imoseyon&folder=hlte)  
+[download for n900t / n900w8 / n900v](http://1drv.ms/1pJPexn)  
 [download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
