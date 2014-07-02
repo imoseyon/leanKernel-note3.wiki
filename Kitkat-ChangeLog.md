@@ -1,5 +1,5 @@
 [download for n900t / n900w8 / n900v](http://1drv.ms/1pJPexn)  
-[download for others](http://androtransfer.com/?developer=imoseyon&folder=hlte-others)  
+[download for others](http://1drv.ms/1pXzyT1)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
 **leanKernel v3.2 (6/25/14)**  
