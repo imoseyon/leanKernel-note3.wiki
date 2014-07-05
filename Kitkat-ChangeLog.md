@@ -3,6 +3,11 @@
 [download for aosp](http://1drv.ms/1pK3eqW)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
+**leanKernel v3.3 (7/4/14)**  
+view commit &bull; Toolchain upgrade to Linaro 14.06    
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/3e57e83753ddb4477d65192af20afa483361d32d">view commit &bull;</a> Linux 3.4.96  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/051f783c28a833b2be019b62931a48149c6ef864">view commit &bull;</a> Linux 3.4.95  
+
 **leanKernel v3.2 (6/25/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/f66dc618d9144c04e695c11e5df016f638ca8059">view commit &bull;</a> merge NF1 stock ramdisk  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/9b9f167e6fce683ee321e3cfd5089ea650306eef">view commit &bull;</a> N900TUVUDNF1 update  
