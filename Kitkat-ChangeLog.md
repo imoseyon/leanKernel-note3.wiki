@@ -3,6 +3,11 @@
 [download for aosp](http://1drv.ms/1pK3eqW)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
+**leanKernel v3.4 (7/14/14)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/c36576400a021e1c4650d7ea0d269ac2ef86cc43">view commit &bull;</a> Linux 3.4.98  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/26f9b48bb46bf4fd4946a215febe736725ef8f4d">view commit &bull;</a> Linux 3.4.97  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/3e83d7a668e81c2d94532e9b5e887a9a27dbbe2b">view commit &bull;</a> Merge pull request #1 from skvalex/lk-kk (stereo call recording support)  
+
 **leanKernel v3.3 (7/4/14)**  
 view commit &bull; Toolchain upgrade to Linaro 14.06    
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/3e57e83753ddb4477d65192af20afa483361d32d">view commit &bull;</a> Linux 3.4.96  
