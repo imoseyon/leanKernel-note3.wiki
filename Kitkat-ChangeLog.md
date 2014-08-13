@@ -3,6 +3,16 @@
 [download for aosp](http://1drv.ms/1pK3eqW)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
+**leanKernel v3.5 (8/12/14)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/78d3589a1b539713408b56c8f14d9e082eb1e550">view commit &bull;</a> Linux 3.4.102  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/dbc33f2795163d83e7a8de0f490360c81e42a573">view commit &bull;</a> NF4 stock ramdisk  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/d27c94c3438850568b99404c09d7b9dba12f00ca">view commit &bull;</a> N900TUVUDNF4 kernel source update  
+view commit &bull; Toolchain upgrade to Linaro 14.07  
+view commit &bull; a bunch of RCU updates from Linaro source  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/ab0e1a46c196788fd3fdc551ff1892fe9c9dce61">view commit &bull;</a> Linux 3.4.101  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/9bb6e2f8d2d9a0a3257c2fba7440f19e82f82e46">view commit &bull;</a> Linux 3.4.100  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/faaabad6c7ec0ea5e0edac035249ac52a99abc20">view commit &bull;</a> Linux 3.4.99  
+
 **leanKernel v3.4 (7/14/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/e0f7db1d156522d52eeb092e91bcf42fb180d48e">view commit &bull;</a> Linux 3.4.98  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/57a66e53dc464687bab031c059c15d0aadaa5e0f">view commit &bull;</a> Linux 3.4.97  
