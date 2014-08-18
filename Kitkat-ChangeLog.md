@@ -3,6 +3,10 @@
 [download for aosp](http://1drv.ms/1pK3eqW)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
+**leanKernel v3.6 (8/17/14)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/9956616982bca812beab57de579445acf39f29f7">view commit &bull;</a> Linux 3.4.103  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/928eee0bb038a7a662ea116c1d81651315d2aeeb">view commit &bull;</a> EXPERIMENT: N9005XXUFNG2 source merged  
+
 **leanKernel v3.5 (8/12/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/78d3589a1b539713408b56c8f14d9e082eb1e550">view commit &bull;</a> Linux 3.4.102  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/dbc33f2795163d83e7a8de0f490360c81e42a573">view commit &bull;</a> NF4 stock ramdisk  
