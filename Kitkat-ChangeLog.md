@@ -5,7 +5,7 @@
 
 **leanKernel v3.6 (8/17/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/9956616982bca812beab57de579445acf39f29f7">view commit &bull;</a> Linux 3.4.103  
-<a href="http://github.com/imoseyon/leanKernel-note3/commit/928eee0bb038a7a662ea116c1d81651315d2aeeb">view commit &bull;</a> EXPERIMENT: N9005XXUFNG2 source merged  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/928eee0bb038a7a662ea116c1d81651315d2aeeb">view commit &bull;</a> N9005XXUFNG2 source merged  
 
 **leanKernel v3.5 (8/12/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/78d3589a1b539713408b56c8f14d9e082eb1e550">view commit &bull;</a> Linux 3.4.102  
