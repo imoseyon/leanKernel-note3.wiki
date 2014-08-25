@@ -3,6 +3,11 @@
 [download for aosp](http://1drv.ms/1pK3eqW)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
+**leanKernel v3.7 (8/24/14)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/a761162fa73aa66d13cf0d4e975039ae7bdbd102">view commit &bull;</a> Revert RCU commits  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/81f8f52ca023ff9b6e4f0439505f532b71479e70">view commit &bull;</a> ramdisk: replace random/urandom with erandom (from frandom)  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/fbfa4a2edb38c1bc109d600802bdef996798066b">view commit &bull;</a> char: frandom: initial commit v1.1  
+
 **leanKernel v3.6 (8/17/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/9956616982bca812beab57de579445acf39f29f7">view commit &bull;</a> Linux 3.4.103  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/928eee0bb038a7a662ea116c1d81651315d2aeeb">view commit &bull;</a> N9005XXUFNG2 source merged  
