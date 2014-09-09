@@ -8,6 +8,7 @@
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/c61e1f1cdeb0e8d2175d9ca1b1c33f5396326e43">view commit &bull;</a> sensorhub: eliminate SSP log spam  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/e56c17a7c15210b08e16bf5396ae39c4e3f15218">view commit &bull;</a> mdnie lite control: add initial control interface (version 1.3)  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/4b17e2f016067c45856d59090640178d8bb3c5d4">view commit &bull;</a> Revert "cpufreq: force cpuN policy to match cpu0 when changing freq or gov"  
+view commit &bull; Toolchain upgrade to Linaro 14.08  
 
 **leanKernel v3.7 (8/24/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/a761162fa73aa66d13cf0d4e975039ae7bdbd102">view commit &bull;</a> Revert RCU commits  
