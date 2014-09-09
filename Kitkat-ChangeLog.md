@@ -3,7 +3,7 @@
 [download for aosp](http://1drv.ms/1pK3eqW)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
-**leanKernel v3.7 (9/9/14)**  
+**leanKernel v3.8 (9/9/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/2399060255453667704ba0f517c2c8bd94ae1fb1">view commit &bull;</a> cpufreq: Fix policy getting stuck when user & kernel min/max don't overlap  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/c61e1f1cdeb0e8d2175d9ca1b1c33f5396326e43">view commit &bull;</a> sensorhub: eliminate SSP log spam  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/e56c17a7c15210b08e16bf5396ae39c4e3f15218">view commit &bull;</a> mdnie lite control: add initial control interface (version 1.3)  
