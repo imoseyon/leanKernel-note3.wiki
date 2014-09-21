@@ -3,6 +3,14 @@
 [download for aosp](http://1drv.ms/1pK3eqW)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
+**leanKernel v3.9 (9/20/14)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/1360483f1dea14750c65d23466ed8d1516b77459">view commit &bull;</a> cpufreq: interactive: large changes from NH7  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/f13ba4ce29c140b6679c69422ef04fdf1c8e6ebc">view commit &bull;</a> msm: support additional sleep modes  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/96c02b64167b46bf9cd24f6a6ba3990600d7143d">view commit &bull;</a> ramdisk: lkconfig: set cpu max frequency  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/2402dbbffe9cdedd8f0f139d1089cdab1a0dd2b4">view commit &bull;</a> defconfig: remove support for USB2LAN  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/28b06234b2d7c940770714b69b98692340f45db5">view commit &bull;</a> N900TUVUDNF9 kernel source update  
+view commit &bull; Change toolchain to Christopher83 Linaro 2014.09  
+
 **leanKernel v3.8 (9/9/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/2399060255453667704ba0f517c2c8bd94ae1fb1">view commit &bull;</a> cpufreq: Fix policy getting stuck when user & kernel min/max don't overlap  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/c61e1f1cdeb0e8d2175d9ca1b1c33f5396326e43">view commit &bull;</a> sensorhub: eliminate SSP log spam  
