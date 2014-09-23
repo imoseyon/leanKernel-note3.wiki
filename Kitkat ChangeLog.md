@@ -3,6 +3,11 @@
 [download for aosp](http://1drv.ms/1pK3eqW)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
+
+**leanKernel v3.9.3 (9/22/14)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/6810e8358c9f39d05ae92627e1e0135f7c30592a">view commit &bull;</a> Revert "Revert "cpufreq: force cpuN policy to match cpu0 when changing freq or gov""  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/bb136438681e127e42e1cf56eddb28a2f4fe566f">view commit &bull;</a> net: wireless: bcmdhd: Reduce scan dwell time to reduce power  
+
 **leanKernel v3.9 (9/20/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/1360483f1dea14750c65d23466ed8d1516b77459">view commit &bull;</a> cpufreq: interactive: large changes from NH7  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/f13ba4ce29c140b6679c69422ef04fdf1c8e6ebc">view commit &bull;</a> msm: support additional sleep modes  
