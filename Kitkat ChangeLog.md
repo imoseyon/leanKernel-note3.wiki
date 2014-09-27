@@ -3,6 +3,11 @@
 [download for aosp](http://1drv.ms/1pK3eqW)  
 [mirror](http://goo.im/devs/imoseyon/hlte)  
 
+**leanKernel v3.10 (9/27/14)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/fd2d711803393cbb1d120f21da75bcd030943b93">view commit &bull;</a> Linux 3.4.104  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/a31aa00a05b322ce8ddc593b496faa509eeb9cd8">view commit &bull;</a> cpufreq: partially revert "cpufreq: force cpuN policy to match cpu0.."  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/d0084e19bb12fad134ba59cc03a39ea6e1b364ed">view commit &bull;</a> bcmdhd: filter multicast in suspend  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/9063d5f184cfd6433d513a1d633d44eaac4cb771">view commit &bull;</a> Faux Sound Control: update to version to 3.6  
 
 **leanKernel v3.9.3 (9/22/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/6810e8358c9f39d05ae92627e1e0135f7c30592a">view commit &bull;</a> Revert "Revert "cpufreq: force cpuN policy to match cpu0 when changing freq or gov""  
