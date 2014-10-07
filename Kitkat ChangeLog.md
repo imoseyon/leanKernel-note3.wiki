@@ -1,7 +1,13 @@
 [download for n900t / n900w8 / n900v](http://1drv.ms/1pJPexn)  
 [download for others](http://1drv.ms/1pXzyT1)  
 [download for aosp](http://1drv.ms/1pK3eqW)  
-[mirror](http://goo.im/devs/imoseyon/hlte)  
+
+**leanKernel v3.11 (10/6/14)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/2cb1071b024af707d364b9c616555c1aaaef7a1b">view commit &bull;</a> msm: kgsl: enable CPU IRQ while suspending context  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/efa57cde61d29b82703ef4d1fc48bfdc72904540">view commit &bull;</a> msm: msm_bus: Suspected fix for deadlock  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/7d1235f50065390837448c4e3f01b9addcc9a17e">view commit &bull;</a> block: row: Fix crash when adding a new field in bio struct  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/db0520a585a01052c601714b0ba01743fd225e61">view commit &bull;</a> block: do not notify urgent request, when flush with data in flight  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/4bb4f5d823348406a8001174dcc899f07ab5ccf3">view commit &bull;</a> Revert "Faux Sound Control: update to version to 3.6"  
 
 **leanKernel v3.10 (9/27/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/fd2d711803393cbb1d120f21da75bcd030943b93">view commit &bull;</a> Linux 3.4.104  
