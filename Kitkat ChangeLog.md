@@ -2,6 +2,12 @@
 [download for others](http://1drv.ms/1pXzyT1)  
 [download for aosp](http://1drv.ms/1pK3eqW)  
 
+**leanKernel v3.11.3 (10/25/14)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/8fa6437a01cf8ffc802af23f5cf90c04b628db0f">view commit &bull;</a> jiffies: Fix timeval conversion to jiffies  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/f8d40cabb573694c092295691251d6f47350422d">view commit &bull;</a> Revert "msm: support additional sleep modes"  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/fac1e05569ccc51eb82fe72e0388751e9cb67193">view commit &bull;</a> Revert "cpufreq: interactive: large changes from NH7"  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/9185dad0e1461eb9c9413a424e1f1c00212ccdab">view commit &bull;</a> bcmdhd: pass ipv6 in suspend  
+
 **leanKernel v3.11 (10/6/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/2cb1071b024af707d364b9c616555c1aaaef7a1b">view commit &bull;</a> msm: kgsl: enable CPU IRQ while suspending context  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/efa57cde61d29b82703ef4d1fc48bfdc72904540">view commit &bull;</a> msm: msm_bus: Suspected fix for deadlock  
