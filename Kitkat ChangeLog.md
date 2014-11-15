@@ -6,7 +6,7 @@
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/41617b850ade8ee86512e74e954637434855af07">view commit &bull;</a> lkconfig: add MMC CRC setting and superuser check  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/ef6fc62c67236e49bcb372ec8c3a2890f35d2fb5">view commit &bull;</a> mmc: core: Expose use_spi_crc module parameter in sysfs  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/38290b533f39ed9faa58bc98d056726d770d66d2">view commit &bull;</a> ramdisk: support both f2fs and ext4 (cache and data only)  
-<a href="http://github.com/imoseyon/leanKernel-note3/commit/8ba89a756f10841305cd85fb75db271eadb7ac3c">view commit &bull;</a> f2fs: add filesystem support"  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/8ba89a756f10841305cd85fb75db271eadb7ac3c">view commit &bull;</a> f2fs: add filesystem support  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/54329979f4cdb9e0dc8f7fd5906bc3e646e20461">view commit &bull;</a> msm: kgsl: Wake up GPU only for touch events  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/3ed70600188071de0af1f6177dfc5428bc26ce19">view commit &bull;</a> touchscreen/keyboard: kill logspam  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/d907efc9551526e393fc85d535005b6637ae0e56">view commit &bull;</a> msm_bam_rmnet: Fix potential memory corruption  
