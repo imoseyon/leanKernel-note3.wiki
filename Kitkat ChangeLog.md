@@ -2,6 +2,17 @@
 [download for others](http://1drv.ms/1pXzyT1)  
 [download for aosp](http://1drv.ms/1pK3eqW)  
 
+**leanKernel v3.12 (11/15/14)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/41617b850ade8ee86512e74e954637434855af07">view commit &bull;</a> lkconfig: add MMC CRC setting and superuser check  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/ef6fc62c67236e49bcb372ec8c3a2890f35d2fb5">view commit &bull;</a> mmc: core: Expose use_spi_crc module parameter in sysfs  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/38290b533f39ed9faa58bc98d056726d770d66d2">view commit &bull;</a> ramdisk: support both f2fs and ext4 (cache and data only)  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/8ba89a756f10841305cd85fb75db271eadb7ac3c">view commit &bull;</a> f2fs: add filesystem support"  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/54329979f4cdb9e0dc8f7fd5906bc3e646e20461">view commit &bull;</a> msm: kgsl: Wake up GPU only for touch events  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/3ed70600188071de0af1f6177dfc5428bc26ce19">view commit &bull;</a> touchscreen/keyboard: kill logspam  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/d907efc9551526e393fc85d535005b6637ae0e56">view commit &bull;</a> msm_bam_rmnet: Fix potential memory corruption  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/b6f563818a889b7e1fa0cd2e05d5140ada82fdaa">view commit &bull;</a> ASoC: msm-lsm-client: handle close gracefully  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/2a6eb894c36e6b5b541284524d562c2841ee33bb">view commit &bull;</a> ASoC: msm: Fix ADM GET PARAM callback  
+
 **leanKernel v3.11.3 (10/25/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/8fa6437a01cf8ffc802af23f5cf90c04b628db0f">view commit &bull;</a> jiffies: Fix timeval conversion to jiffies  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/f8d40cabb573694c092295691251d6f47350422d">view commit &bull;</a> Revert "msm: support additional sleep modes"  
