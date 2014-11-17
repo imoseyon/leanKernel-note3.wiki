@@ -2,6 +2,10 @@
 [download for others](http://1drv.ms/1pXzyT1)  
 [download for aosp](http://1drv.ms/1pK3eqW)  
 
+**leanKernel v3.12.3 (11/16/14)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/afda7d2329a0c8b282b8deaac405783c97b0572c">view commit &bull;</a> ramdisk: remove more knox stuff (container)  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/bca2ece4741b957e05cae70541859af0181f7569">view commit &bull;</a> ramdisk: modified sepolicy to allow sec labeling for f2fs  
+
 **leanKernel v3.12 (11/15/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/41617b850ade8ee86512e74e954637434855af07">view commit &bull;</a> lkconfig: add MMC CRC setting and superuser check  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/ef6fc62c67236e49bcb372ec8c3a2890f35d2fb5">view commit &bull;</a> mmc: core: Expose use_spi_crc module parameter in sysfs  
