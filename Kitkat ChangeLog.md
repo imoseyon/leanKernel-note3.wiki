@@ -2,6 +2,13 @@
 [download for others](http://1drv.ms/1pXzyT1)  
 [download for aosp](http://1drv.ms/1pK3eqW)  
 
+**leanKernel v3.13 (11/29/14)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/6b8ee7d514e3d0e36188c40d54bb4a65f758b23a">view commit &bull;</a> ramdisk: support f2fs for /system too  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/bdc10ac123b33afeae713c424c20dd39fa80a6b1">view commit &bull;</a> fs: sync: Asynchronous Fsync from HTC  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/735d71754e360d8725c374c065d57c49ca722b19">view commit &bull;</a> f2fs: updated to latest samsung source  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/483a071400c1c13b09033e6467ff3bc53f99e1f8">view commit &bull;</a> msm: memutils: Enabled optimized mem utilities (optimized for 8084)  
+view commit &bull; Upgraded toolchain to gcc 4.9.3    
+
 **leanKernel v3.12.3 (11/16/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/afda7d2329a0c8b282b8deaac405783c97b0572c">view commit &bull;</a> ramdisk: remove more knox stuff (container)  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/bca2ece4741b957e05cae70541859af0181f7569">view commit &bull;</a> ramdisk: modified sepolicy to allow sec labeling for f2fs  
