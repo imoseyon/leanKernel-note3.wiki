@@ -2,6 +2,16 @@
 [download for others](http://1drv.ms/1pXzyT1)  
 [download for aosp](http://1drv.ms/1pK3eqW)  
 
+**leanKernel v3.15 (1/1/15)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/b2c99095e07bf159c81f393c71a4134a3d8a24ff">view commit &bull;</a> msm: kgsl: Keep track of kernel space mappings to memory  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/e2cb9dd8520926a3a7522383c14a0a7085a95ae7">view commit &bull;</a> msm: kgsl: Fix memory entry leak when calling adreno_convertaddr  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/ed58f7ebf7b1a800b275e25ae442d9e8055a505c">view commit &bull;</a> mmc: core: Fix unclocked access in get_xfer_remain/stop_request  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/fd91d8ac01135a7fa7128f4d3fe3e78f1fff4222">view commit &bull;</a> f2fs: updated to "reuse inode_entry_slab in gc procedure for using slab more effectively"  
+<a href="http://github.com/imoseyon/leanKernel-note3/compare/0041dc8...cda3d5a">view commit &bull;</a> net: updates from android  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/0041dc83dca1abbc5ccbb9b92f09f70eef245449">view commit &bull;</a> Makefile: gcc compile optimizations  
+<a href="http://github.com/imoseyon/leanKernel-note3/compare/387d96c8...d263ca6">view commit &bull;</a> random: further tweaks to reduce entropy depletion  
+view commit &bull; Upgraded toolchain to Linaro 2014.12  
+
 **leanKernel v3.14 (12/12/14)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/055f0727d5f40de55a346f4978c4133f697348a9">view commit &bull;</a> ramdisk: fix power off charge animation  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/68b712cad7c30ca86634cde8d0a631256e40037a">view commit &bull;</a> f2fs: updated to "avoid to ra unneeded blocks in recover flow"  
