@@ -2,6 +2,14 @@
 [download for others](http://1drv.ms/1pXzyT1)  
 [download for aosp](http://1drv.ms/1pK3eqW)  
 
+**leanKernel v3.16 (1/18/15)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/eeea02eeb93515d90a0f55e4584aa5920416d719">view commit &bull;</a> cpufreq: ondemand: disable cpu-boost when switched to ondemand  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/c71eeb1dbd21761ff649a271a6568c4b3acdf58d">view commit &bull;</a> cpufreq: cpu-boost: allow enable/disable via sysfs  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/d4b1423e68e7b73bd437c99c1000b3753d8474ec">view commit &bull;</a> f2fs: updated to "add f2fs_destroy_trace_ios to free radix tree"  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/bc03455eb95f382ec3f754dd39009fd454ef230d">view commit &bull;</a> arm/dt: including more dts files for SM-N900S/K compatibility  
+<a href="http://github.com/imoseyon/leanKernel-note3/compare/6036166...18e9602">view commit &bull;</a> ARM: enable kernel mode NEON and add NEON crypto implementations  
+view commit &bull; Upgraded toolchain to Linaro (christopher83) 2015.01  
+
 **leanKernel v3.15 (1/1/15)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/b2c99095e07bf159c81f393c71a4134a3d8a24ff">view commit &bull;</a> msm: kgsl: Keep track of kernel space mappings to memory  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/e2cb9dd8520926a3a7522383c14a0a7085a95ae7">view commit &bull;</a> msm: kgsl: Fix memory entry leak when calling adreno_convertaddr  
