@@ -2,6 +2,10 @@
 [download for others](http://1drv.ms/1pXzyT1)  
 [download for aosp](http://1drv.ms/1pK3eqW)  
 
+**leanKernel v3.17 (2/7/15)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/f77368ff723c70da10671ade6b979db472b3f935">view commit &bull;</a> net: wireless: bcmdhd: Remove WLAN_CIPHER_SUITE_AES_CMAC advertisement  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/1c1bdcabee663903d5d88f5e401f6d88c17b5191">view commit &bull;</a> Linux 3.4.106  
+
 **leanKernel v3.16 (1/18/15)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/eeea02eeb93515d90a0f55e4584aa5920416d719">view commit &bull;</a> cpufreq: ondemand: disable cpu-boost when switched to ondemand  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/c71eeb1dbd21761ff649a271a6568c4b3acdf58d">view commit &bull;</a> cpufreq: cpu-boost: allow enable/disable via sysfs  
