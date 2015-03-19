@@ -1,4 +1,4 @@
-[download for touchwiz]()  
+[download for touchwiz](https://onedrive.live.com/?cid=F1ED4BADFEE3FC02&id=F1ED4BADFEE3FC02%21110)  
 [download for aosp](http://1drv.ms/15fS5pt)  
 
 **leanKernel v6.0 (3/18/15)**  
