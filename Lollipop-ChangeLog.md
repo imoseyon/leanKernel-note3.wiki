@@ -1,6 +1,12 @@
 [download for touchwiz](https://onedrive.live.com/?cid=F1ED4BADFEE3FC02&id=F1ED4BADFEE3FC02%21110)  
 [download for aosp](http://1drv.ms/15fS5pt)  
 
+**leanKernel v6.1 (3/27/15)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/b17dcd517cde6761791aa160cceaea7acccec8aa">view commit &bull;</a> ramdisk: lkconfig: symlink to "lk" for less typing  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/2878d5f4035c66a01925218955b6bca3a3e5b76f">view commit &bull;</a> defconfig: remove bloat  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/d1ba910af6d1c596e5081aa489698a937d6e9e37">view commit &bull;</a> f2fs: updated to "report -ENOENT for unreached data indices"  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/b1e80f4a7bc0950e5611bd87fac7af775ddad44c">view commit &bull;</a> ramdisk: support f2fs for /data and /cache  
+
 **leanKernel v6.0 (3/18/15)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/40e8a9a9f50990af62e20cabe616daf3c35b6dba">view commit &bull;</a> cpufreq: prevent mpdecision from manipulating scaling_max_freq  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/9f964bd8ec3ae5fc47d60d31db1b09328936a0c9">view commit &bull;</a> ramdisk: lkconfig: add option to list wakelocks and cleanup a bit  
