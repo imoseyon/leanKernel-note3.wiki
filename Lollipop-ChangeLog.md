@@ -1,6 +1,9 @@
 [download for touchwiz](https://onedrive.live.com/?cid=F1ED4BADFEE3FC02&id=F1ED4BADFEE3FC02%21110)  
 [download for aosp](http://1drv.ms/15fS5pt)  
 
+**leanKernel v6.1.6 (4/1/15)**  
+Fixed SD card issue  
+
 **leanKernel v6.1 (3/27/15)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/b17dcd517cde6761791aa160cceaea7acccec8aa">view commit &bull;</a> ramdisk: lkconfig: symlink to "lk" for less typing  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/2878d5f4035c66a01925218955b6bca3a3e5b76f">view commit &bull;</a> defconfig: remove bloat  
