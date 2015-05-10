@@ -1,6 +1,11 @@
 [download for touchwiz](https://onedrive.live.com/?cid=F1ED4BADFEE3FC02&id=F1ED4BADFEE3FC02%21110)  
 [download for aosp](http://1drv.ms/15fS5pt)  
 
+**leanKernel v6.2 (5/10/15)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/bd4341c9aa03b7db15635479dcf5f534e6c6052c">view commit &bull;</a> ipv4: Missing sk_nulls_node_init() in ping_unhash().  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/5c9c1b975b337ae650a5b0f70dfc89909ec48c3d">view commit &bull;</a> interactive: CPU FREQUENCY DRIVERS- Set cpu_load calculation on current frequency  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/13542281578987f243a6bb60fee2e1dbaa5175e7">view commit &bull;</a> Linux 3.4.107  
+
 **leanKernel v6.1.6 (4/1/15)**  
 Fixed SD card issue  
 
