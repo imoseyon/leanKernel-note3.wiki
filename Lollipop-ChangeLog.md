@@ -1,6 +1,11 @@
 [download for touchwiz](https://onedrive.live.com/?cid=F1ED4BADFEE3FC02&id=F1ED4BADFEE3FC02%21110)  
 [download for aosp](http://1drv.ms/15fS5pt)  
 
+**leanKernel v6.3 (6/23/15)**  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/46c51dc3990ca8a1ab29abc4e34a5ad3407666f1">view commit &bull;</a> Introduce Adreno idler for devfreq-based Adreno devices  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/49cbfc4c9207b2f45710d284786dc14688576972">view commit &bull;</a> Linux 3.4.108  
+<a href="http://github.com/imoseyon/leanKernel-note3/commit/90a1ba993e23406cb1ebc58d1f5575425a2b1ff7">view commit &bull;</a> netfilter: xt_socket: fix a stack corruption bug  
+
 **leanKernel v6.2 (5/10/15)**  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/bd4341c9aa03b7db15635479dcf5f534e6c6052c">view commit &bull;</a> ipv4: Missing sk_nulls_node_init() in ping_unhash().  
 <a href="http://github.com/imoseyon/leanKernel-note3/commit/5c9c1b975b337ae650a5b0f70dfc89909ec48c3d">view commit &bull;</a> interactive: CPU FREQUENCY DRIVERS- Set cpu_load calculation on current frequency  
